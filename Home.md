@@ -37,7 +37,6 @@ end
 - FS
 - OSRun
 - Shell
-- ProgramLocation
 - CanClose
 - Close
 - Run
@@ -320,29 +319,3 @@ If all your files are global use this:
 	end
 	
 *Programs that use this: LuaIDE, Sketch, Shell*
-	
-
-### RequestRunAtStartup
-
-Asks the user if they'd like to run your program at startup. This is run asynchronously, you will not know when what the click. They can select 'Never Ask', so they will not always see the window.
-
-Usage:
-
-	if SpeedOS then
-		SpeedOS.RequestRunAtStartup()
-	end
-	
-*Programs that use this: no
-
-
-### DoesRunAtStartup
-
-Returns true if your program will run at startup.
-
-Usage:
-
-	if SpeedOS and SpeedOS.DoesRunAtStartup() then
-	        --Runs at startup
-	end
-	
-*Programs that use this: no

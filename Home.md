@@ -282,7 +282,7 @@ A global version of os.loadAPI. If you need to use os.loadAPI on a global file, 
 Usage:
 
 	if SpeedOS then
-		SpeedOS.LoadAPI('/System/API/Drawing.lua')
+		SpeedOS.LoadAPI('/System/API/Drawing')
 	end
 	
 *Programs that use this: Files, About SpeedOS, Settings & more*
@@ -296,7 +296,7 @@ A global version of loadfile. If you need to use loadfile on a global file, this
 Usage:
 
 	if SpeedOS then
-		SpeedOS.LoadFile('/System/API/Drawing.lua')
+		SpeedOS.LoadFile('/System/API/Drawing')
 	end
 	
 *Programs that use this: LuaIDE, Shell, Unpackager & more*

@@ -2,13 +2,6 @@
 
 SpeedOS has an API that is automatically loaded in to every program when being run as a SpeedOS program. It allows you to do things such as change the title bar colours, access the global file system, close the program and shutdown the computer (which is sandboxed by default).
 
-To use **SpeedOS API** just put *loader*(from `SpeedAPI/loader`) to your application path. Then, put this in *first lines* of your code:
-```
-os.loadAPI("loader")
-SpeedOS = loader.OS()
-```
-Now, you can use **SpeedOS API**!
-
 ## How SpeedOS Programs Run
 
 *While not essential, it's probably best to understand how programs are run in SpeedOS and the sandboxed environment they run in. If you don't need to know or already know, skip to the next section.*
